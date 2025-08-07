@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head><title>{{ root[1] }}</title></head>
+<body>
+<h2>{{ root[1] }}</h2>
+<p>{{ root[2] }}</p>
+<p><i>By {{ root[3] }}</i></p>
+
+<hr>
+<h3>Replies</h3>
+{% for reply in replies %}
+    <div style="margin-left: 20px;">
+        <p>{{ reply[2] }}</p>
+        <p><i>By {{ reply[3] }}</i></p>
+        <a href="{{ url_for('post', parent_id=reply[0]) }}">Reply</a>
+        <hr>
+    </div>
+{% endfor %}
+
+<a href="{{ url_for('post', parent_id=root[0]) }}">Reply to Thread</a>
+</body>
+</html>

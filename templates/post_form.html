@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head><title>New Post</title></head>
+<body>
+<h2>Post a Message</h2>
+<form method="POST">
+  <input type="hidden" name="parent_id" value="{{ parent_id }}">
+  <label>Subject: <input type="text" name="subject" required></label><br><br>
+  <label>Body:<br><textarea name="body" rows="5" cols="40" required></textarea></label><br><br>
+  <label>Author: <input type="text" name="author"></label><br><br>
+  <button type="submit">Post</button>
+</form>
+</body>
+</html>
